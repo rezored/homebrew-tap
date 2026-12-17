@@ -1,6 +1,6 @@
 cask "cubicle-crew" do
-  version "2.16.0"
-  sha256 "09d9baea916ca572a6a78656152aec77176325aa28d30539feda26011d587ca6"
+  version "2.22.2"
+  sha256 "c52ff9b38ddd2d25c5f67965500fc6d02898611d61a7703c3dbda2a7c05df4a9"
 
   url "https://github.com/rezored/cubicle-crew/releases/download/v#{version}/CubicleCrew-#{version}-mac.dmg"
   name "Cubicle Crew"
